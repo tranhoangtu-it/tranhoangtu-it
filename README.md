@@ -41,6 +41,19 @@ Production web applications running globally at the edge with MIT open-core libr
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### [clawleak](https://github.com/tranhoangtu-it/clawleak) — Flagship AI Agent Secret Scanner & Guard
+Find, losslessly redact (JSON/JSONL AST), and block plaintext secrets leaked into Claude Code (`.claude/settings.local.json`, session histories), Cursor, Codex, Gemini CLI, Aider & MCP local files — **100% offline, zero runtime dependencies**.
+
+```bash
+npx clawleak@latest
+```
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-10B981?style=flat-square) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/clawleak?style=flat-square)
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [mcpman](https://github.com/tranhoangtu-it/mcpman)
@@ -119,6 +132,9 @@ ML-powered Vietlott prediction using LSTM, Random Forest, backtesting & risk ana
 Try my developer tools and cross-platform package managers directly from your terminal:
 
 ```bash
+# Audit local AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, Aider & MCP) for plaintext secrets
+npx clawleak@latest
+
 # Universal MCP server package manager (Claude, Cursor, VS Code, Windsurf, Continue, Codex CLI, Zed)
 npx mcpman@latest install @modelcontextprotocol/server-github
 
