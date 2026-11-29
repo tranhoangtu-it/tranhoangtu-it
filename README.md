@@ -6,7 +6,7 @@
 
 Vietnam · Remote (UTC+7) · Available for **Fast-Turnaround Engineering, Edge SaaS & AI Automation Contracts**
 
-<a href="https://gitranks.com/user/tranhoangtu-it"><img src="https://img.shields.io/badge/GitRanks-135.2k%2B_%E2%AD%90_Contributions_(Legend_3)-7C3AED?style=flat-square&logo=github&logoColor=white" alt="GitRanks" /></a>
+<a href="https://gitranks.com/user/tranhoangtu-it"><img src="https://img.shields.io/badge/GitRanks-135.3k%2B_%E2%AD%90_Contributions_(Legend_3)-7C3AED?style=flat-square&logo=github&logoColor=white" alt="GitRanks" /></a>
 <a href="https://tuth.site"><img src="https://img.shields.io/badge/Portfolio-tuth.site-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://tranhoangtu-it.github.io"><img src="https://img.shields.io/badge/Developer_Hub-tranhoangtu--it.github.io-111827?style=flat-square&logo=github&logoColor=white" alt="Developer Hub" /></a>
 <a href="https://tranhoangtu.gumroad.com"><img src="https://img.shields.io/badge/Pro_Source_Bundles-Gumroad-FF90E8?style=flat-square&logo=gumroad&logoColor=black" alt="Gumroad" /></a>
@@ -43,56 +43,59 @@ Production web applications running globally at the edge with MIT open-core libr
 <tr>
 <td width="50%" valign="top">
 
-### [agentlens](https://github.com/tranhoangtu-it/agentlens)
-Self-hosted observability for AI agents — trace tool calls and debug agent runs.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/agentlens?style=flat-square)
-</td>
-<td width="50%" valign="top">
-
 ### [mcpman](https://github.com/tranhoangtu-it/mcpman)
-Package manager for MCP servers across Claude, VS Code, Cursor, and more.
+Package manager for MCP servers — install, audit, and sync servers across Claude, VS Code, Cursor, Windsurf, Continue, and Zed.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/mcpman?style=flat-square)
 </td>
-</tr>
-<tr>
-<td valign="top">
-
-### [ColotCook](https://github.com/tranhoangtu-it/ColotCook)
-AI coding agent in pure Rust — multi-provider, 19 tools, plugins, MCP, sandboxing.
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/ColotCook?style=flat-square)
-</td>
-<td valign="top">
-
-### [ai-hallucination-firewall](https://github.com/tranhoangtu-it/ai-hallucination-firewall)
-Pre-commit proxy that catches hallucinated functions and imports in AI-generated code.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/ai-hallucination-firewall?style=flat-square)
-</td>
-</tr>
-<tr>
-<td valign="top">
+<td width="50%" valign="top">
 
 ### [mcphub](https://github.com/tranhoangtu-it/mcphub)
-Curated hub to browse, search, and install 40+ MCP servers.
+Curated hub to browse, search, export/import, and install 40+ MCP servers across AI clients.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/mcphub?style=flat-square)
 </td>
+</tr>
+<tr>
 <td valign="top">
 
-### [rag-chatbot](https://github.com/tranhoangtu-it/rag-chatbot)
-Document Q&A with retrieval-augmented generation, source citations, and streaming.
+### [twokey](https://github.com/tranhoangtu-it/twokey)
+Two-person rule for AI agents: local proxy that holds destructive cloud API calls until human approval.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/rag-chatbot?style=flat-square)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/twokey?style=flat-square)
+</td>
+<td valign="top">
+
+### [kvguard](https://github.com/tranhoangtu-it/kvguard)
+Local proxy, CI gate & TUI that catches 1-token prompt/KV cache prefix misses and auto-heals requests.
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/kvguard?style=flat-square)
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### [agentlens](https://github.com/tranhoangtu-it/agentlens)
+Self-hosted observability for AI agents — trace tool calls, evaluate prompts, replay runs, and debug flows.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/agentlens?style=flat-square)
+</td>
+<td valign="top">
+
+### [vietlott-ai-predictor](https://github.com/tranhoangtu-it/vietlott-ai-predictor)
+ML-powered Vietlott prediction using LSTM, Random Forest, backtesting & risk analytics.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/vietlott-ai-predictor?style=flat-square)
 </td>
 </tr>
 </table>
 
 ## Also Built
 
-- [FHIRBridge](https://github.com/Digital-Healthcare-OpenSource/FHIRBridge) — open-source HL7 FHIR R4 toolkit: de-identification, CSV/Excel import, SSRF-hardened self-hosting (25+ merged PRs)
+- [ColotCook](https://github.com/tranhoangtu-it/ColotCook) — AI coding agent in pure Rust — multi-provider, 19 tools, plugins, MCP, sandboxing
+- [ai-hallucination-firewall](https://github.com/tranhoangtu-it/ai-hallucination-firewall) — pre-commit proxy that catches hallucinated functions and imports in AI-generated code
+- [rag-chatbot](https://github.com/tranhoangtu-it/rag-chatbot) — document Q&A with retrieval-augmented generation, source citations, and streaming
+- [FHIRBridge](https://github.com/Digital-Healthcare-OpenSource/FHIRBridge) — open-source HL7 FHIR R4 toolkit: de-identification, CSV/Excel import, SSRF-hardened self-hosting (29+ merged PRs)
 - [ai-cost-profiler](https://github.com/tranhoangtu-it/ai-cost-profiler) — token, latency, and cost profiling across LLM providers
 - [repo-archaeologist](https://github.com/tranhoangtu-it/repo-archaeologist) — reconstructs the architecture of legacy codebases
 - [vong-ai-recorder](https://github.com/tranhoangtu-it/vong-ai-recorder) — multilingual speech-to-text desktop app with local Whisper (Rust)
@@ -116,7 +119,7 @@ Document Q&A with retrieval-augmented generation, source citations, and streamin
 Try my developer tools and cross-platform package managers directly from your terminal:
 
 ```bash
-# Universal MCP server package manager (Claude, Cursor, VS Code, Codex CLI, Zed)
+# Universal MCP server package manager (Claude, Cursor, VS Code, Windsurf, Continue, Codex CLI, Zed)
 npx mcpman@latest install @modelcontextprotocol/server-github
 
 # macOS & Linux Homebrew tap for developer CLIs
