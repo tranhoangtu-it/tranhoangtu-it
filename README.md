@@ -43,11 +43,11 @@ Production web applications running globally at the edge with MIT open-core libr
 <tr>
 <td colspan="2" valign="top">
 
-### [clawleak](https://github.com/tranhoangtu-it/clawleak) — Flagship AI Agent Secret Scanner & Guard
+### [clawleak](https://github.com/tranhoangtu-it/clawleak) — Flagship AI Agent Secret Scanner & Guard ([Live Browser Playground](https://tranhoangtu-it.github.io/clawleak/))
 Find, losslessly redact (JSON/JSONL AST), and block plaintext secrets leaked into Claude Code (`.claude/settings.local.json`, session histories), Cursor, Codex, Gemini CLI, Aider & MCP local files — **100% offline, zero runtime dependencies**.
 
 ```bash
-npx clawleak@latest
+npx github:tranhoangtu-it/clawleak
 ```
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-10B981?style=flat-square) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/clawleak?style=flat-square)
@@ -56,15 +56,15 @@ npx clawleak@latest
 <tr>
 <td width="50%" valign="top">
 
-### [mcpman](https://github.com/tranhoangtu-it/mcpman)
+### [mcpman](https://github.com/tranhoangtu-it/mcpman) · [Live Site](https://tranhoangtu-it.github.io/mcpman/)
 Package manager for MCP servers — install, audit, and sync servers across Claude, VS Code, Cursor, Windsurf, Continue, and Zed.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/mcpman?style=flat-square)
 </td>
 <td width="50%" valign="top">
 
-### [mcphub](https://github.com/tranhoangtu-it/mcphub)
-Curated hub to browse, search, export/import, and install 40+ MCP servers across AI clients.
+### [mcphub](https://github.com/tranhoangtu-it/mcphub) · [Live Directory](https://tranhoangtu-it.github.io/mcphub/)
+Curated hub to browse, search, copy ready-to-paste `mcpServers` JSON, and install 43+ MCP servers across AI clients.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/mcphub?style=flat-square)
 </td>
@@ -72,14 +72,14 @@ Curated hub to browse, search, export/import, and install 40+ MCP servers across
 <tr>
 <td valign="top">
 
-### [twokey](https://github.com/tranhoangtu-it/twokey)
+### [twokey](https://github.com/tranhoangtu-it/twokey) · [Live Sandbox](https://tranhoangtu-it.github.io/twokey/)
 Two-person rule for AI agents: local proxy that holds destructive cloud API calls until human approval.
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/twokey?style=flat-square)
 </td>
 <td valign="top">
 
-### [kvguard](https://github.com/tranhoangtu-it/kvguard)
+### [kvguard](https://github.com/tranhoangtu-it/kvguard) · [Live Calculator](https://tranhoangtu-it.github.io/kvguard/)
 Local proxy, CI gate & TUI that catches 1-token prompt/KV cache prefix misses and auto-heals requests.
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/kvguard?style=flat-square)
@@ -88,14 +88,14 @@ Local proxy, CI gate & TUI that catches 1-token prompt/KV cache prefix misses an
 <tr>
 <td valign="top">
 
-### [agentlens](https://github.com/tranhoangtu-it/agentlens)
+### [agentlens](https://github.com/tranhoangtu-it/agentlens) · [Live Explorer](https://tranhoangtu-it.github.io/agentlens/)
 Self-hosted observability for AI agents — trace tool calls, evaluate prompts, replay runs, and debug flows.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/agentlens?style=flat-square)
 </td>
 <td valign="top">
 
-### [vietlott-ai-predictor](https://github.com/tranhoangtu-it/vietlott-ai-predictor)
+### [vietlott-ai-predictor](https://github.com/tranhoangtu-it/vietlott-ai-predictor) · [Live Dashboard](https://vietlott-ai.pages.dev)
 ML-powered Vietlott prediction using LSTM, Random Forest, backtesting & risk analytics.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/vietlott-ai-predictor?style=flat-square)
@@ -133,16 +133,18 @@ Try my developer tools and cross-platform package managers directly from your te
 
 ```bash
 # Audit local AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, Aider & MCP) for plaintext secrets
-npx clawleak@latest
+npx github:tranhoangtu-it/clawleak
 
 # Universal MCP server package manager (Claude, Cursor, VS Code, Windsurf, Continue, Codex CLI, Zed)
 npx mcpman@latest install @modelcontextprotocol/server-github
 
 # macOS & Linux Homebrew tap for developer CLIs
 brew tap tranhoangtu-it/tap https://github.com/tranhoangtu-it/homebrew-tap
+brew install clawleak twokey kvguard
 
 # Windows admin-free Scoop bucket
 scoop bucket add tranhoangtu https://github.com/tranhoangtu-it/scoop-bucket
+scoop install clawleak twokey kvguard
 ```
 
 ## Work With Me
