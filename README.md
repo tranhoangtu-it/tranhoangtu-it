@@ -48,10 +48,26 @@ Production web applications running globally at the edge with MIT open-core libr
 Find, losslessly redact (JSON/JSONL AST), and block plaintext secrets leaked into Claude Code (`.claude/settings.local.json`, session histories), Cursor, Codex, Gemini CLI, Aider & MCP local files — **100% offline, zero runtime dependencies**.
 
 ```bash
-npx github:tranhoangtu-it/clawleak
+npx clawleak
 ```
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-10B981?style=flat-square) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/clawleak?style=flat-square)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [phiguard](https://github.com/tranhoangtu-it/phiguard) · [Live Playground](https://tranhoangtu-it.github.io/phiguard/)
+Zero-dependency PHI de-identification, HIPAA Safe Harbor / VN QĐ 4750 BHYT XML / JP APPI guardrails & MCP server for HL7 FHIR and HL7v2.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-10B981?style=flat-square) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/phiguard?style=flat-square)
+</td>
+<td width="50%" valign="top">
+
+### [dicomguard](https://github.com/tranhoangtu-it/dicomguard) · [Live Playground](https://tranhoangtu-it.github.io/dicomguard/)
+Zero-dependency binary DICOM Part 10 inspector, NEMA PS3.15 de-identifier, burned-in pixel PHI risk detector & stdio MCP server.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-10B981?style=flat-square) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/dicomguard?style=flat-square)
 </td>
 </tr>
 <tr>
@@ -65,7 +81,7 @@ Package manager for MCP servers — install, audit, and sync servers across Clau
 <td width="50%" valign="top">
 
 ### [mcphub](https://github.com/tranhoangtu-it/mcphub) · [Live Directory](https://tranhoangtu-it.github.io/mcphub/)
-Curated hub to browse, search, copy ready-to-paste `mcpServers` JSON, and install 43+ MCP servers across AI clients.
+Curated hub to browse, search, copy ready-to-paste `mcpServers` JSON, and install 54+ MCP servers across AI clients.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![stars](https://img.shields.io/github/stars/tranhoangtu-it/mcphub?style=flat-square)
 </td>
